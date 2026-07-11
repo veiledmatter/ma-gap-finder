@@ -1,0 +1,96 @@
+INFO:     Started server process [21676]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+Starting MA Gap Finder server on http://0.0.0.0:8000
+INFO:     127.0.0.1:63034 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54997 - "GET /api/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56851 - "POST /api/search HTTP/1.1" 200 OK
+Backed up data to: C:\Users\veile\Documents\ma-gap-finder-backup\2026-07-10_232934
+INFO:     127.0.0.1:56856 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56861 - "GET /api/stats?topic=test_sma_nusinersen&granularity=medium HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "GET /api/topics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "POST /api/search HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52387 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61974 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53605 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53607 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57401 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57404 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50682 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50686 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51907 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53821 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53823 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53825 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61587 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62040 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50253 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50256 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63537 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59090 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59093 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65007 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64002 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64008 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64447 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64449 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53964 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53968 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+Backed up data to: C:\Users\veile\Documents\ma-gap-finder-backup\2026-07-10_233110
+INFO:     127.0.0.1:62262 - "GET /api/progress?topic=test_broad_sma HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62264 - "GET /api/stats?topic=test_broad_sma&granularity=medium HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52820 - "POST /api/extract HTTP/1.1" 200 OK
+Resuming PICO extraction for 'test_sma_nusinersen': 0/10 already processed, 10 remaining.
+Processing 1/10 (overall 0/10)... (PMID: 39113515)
+INFO:     127.0.0.1:64300 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62960 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62979 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+Processing 2/10 (overall 1/10)... (PMID: 35744055)
+INFO:     127.0.0.1:50422 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52730 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+Ollama JSON parse attempt 1 failed: Expecting value: line 2 column 17 (char 18)
+INFO:     127.0.0.1:63697 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+Processing 3/10 (overall 2/10)... (PMID: 35744029)
+INFO:     127.0.0.1:56658 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52714 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+Processing 4/10 (overall 3/10)... (PMID: 35208537)
+INFO:     127.0.0.1:52722 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49691 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+Processing 5/10 (overall 4/10)... (PMID: 34236007)
+INFO:     127.0.0.1:56934 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60428 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+Processing 6/10 (overall 5/10)... (PMID: 33792051)
+INFO:     127.0.0.1:51855 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65069 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+Processing 7/10 (overall 6/10)... (PMID: 32800069)
+INFO:     127.0.0.1:65074 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54357 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+Processing 8/10 (overall 7/10)... (PMID: 32060244)
+INFO:     127.0.0.1:54361 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57108 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+Processing 9/10 (overall 8/10)... (PMID: 32006461)
+INFO:     127.0.0.1:57116 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64776 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+Processing 10/10 (overall 9/10)... (PMID: 31973611)
+INFO:     127.0.0.1:64780 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49687 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+Backed up data to: C:\Users\veile\Documents\ma-gap-finder-backup\2026-07-10_233258
+INFO:     127.0.0.1:57576 - "GET /api/progress?topic=test_sma_nusinersen HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57578 - "GET /api/stats?topic=test_sma_nusinersen&granularity=medium HTTP/1.1" 200 OK
+Backed up data to: C:\Users\veile\Documents\ma-gap-finder-backup\2026-07-10_233308
+INFO:     127.0.0.1:63289 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60825 - "GET /api/stats?topic=test_sma_nusinersen&granularity=medium HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60827 - "GET /api/opportunities?topic=test_sma_nusinersen&granularity=medium HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50723 - "GET /api/download/papers?topic=test_sma_nusinersen&format=csv HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51649 - "GET /api/download/report?topic=test_sma_nusinersen&granularity=medium HTTP/1.1" 200 OK
+Backed up data to: C:\Users\veile\Documents\ma-gap-finder-backup\2026-07-10_233324
+INFO:     127.0.0.1:51651 - "DELETE /api/clear HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50482 - "GET /api/stats?topic=test_sma_nusinersen&granularity=medium HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59167 - "POST /api/search HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59169 - "POST /api/search HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:60848 - "GET / HTTP/1.1" 200 OK
+Backed up data to: C:\Users\veile\Documents\ma-gap-finder-backup\2026-07-10_233344
+INFO:     127.0.0.1:55157 - "DELETE /api/clear HTTP/1.1" 200 OK
+Backed up data to: C:\Users\veile\Documents\ma-gap-finder-backup\2026-07-10_233346
+INFO:     127.0.0.1:55160 - "DELETE /api/clear HTTP/1.1" 200 OK
